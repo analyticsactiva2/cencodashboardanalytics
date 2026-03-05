@@ -1,81 +1,4 @@
 ﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,TIPO_MES
-Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,58.0,151,Mensual
-Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mallplaza,61.6,151,Mensual
-Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,66.1,151,Mensual
-Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,37.2,151,Mensual
-Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mall Open,34.6,151,Mensual
-Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,MUT,59.2,151,Mensual
-Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,30.7,151,Mensual
-Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,61.8,150,Mensual
-Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,83.6,150,Mensual
-Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,48.4,150,Mensual
-Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,44.7,150,Mensual
-Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,32.2,150,Mensual
-Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,MUT,48.9,150,Mensual
-Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,39.8,150,Mensual
-Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,58.3,150,Mensual
-Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,71.6,150,Mensual
-Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,71.1,150,Mensual
-Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,44.2,150,Mensual
-Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,31.7,150,Mensual
-Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,34.5,150,Mensual
-Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,36.3,150,Mensual
-Dimensión entretención,Feb,RM,ZONA2,Cenco Malls,59.5,451,Mensual
-Dimensión entretención,Feb,RM,ZONA2,Mallplaza,73.4,451,Mensual
-Dimensión entretención,Feb,RM,ZONA2,Mall Arauco,61.2,451,Mensual
-Dimensión entretención,Feb,RM,ZONA2,Mall Vivo,42.5,451,Mensual
-Dimensión entretención,Feb,RM,ZONA2,Mall Open,32.7,451,Mensual
-Dimensión entretención,Feb,RM,ZONA2,MUT,46.6,451,Mensual
-Dimensión entretención,Feb,RM,ZONA2,Mall Paseo,36.1,451,Mensual
-Dimensión entretención,Feb,Regiones,ZONA2,Cenco Malls,58.8,302,Mensual
-Dimensión entretención,Feb,Regiones,ZONA2,Mallplaza,58.3,302,Mensual
-Dimensión entretención,Feb,Regiones,ZONA2,Mall Arauco,43.6,302,Mensual
-Dimensión entretención,Feb,Regiones,ZONA2,Mall Vivo,37.5,302,Mensual
-Dimensión entretención,Feb,Regiones,ZONA2,Mall Open,33.3,302,Mensual
-Dimensión entretención,Feb,Regiones,ZONA2,MUT,13.9,302,Mensual
-Dimensión entretención,Feb,Regiones,ZONA2,Mall Paseo,37.2,302,Mensual
-Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,45.8,60,Mensual
-Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,45.4,60,Mensual
-Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,83.4,60,Mensual
-Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,25.7,60,Mensual
-Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,22.1,60,Mensual
-Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,MUT,16.6,60,Mensual
-Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,51.5,60,Mensual
-Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,37.4,61,Mensual
-Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,88.4,61,Mensual
-Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,33.1,61,Mensual
-Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,27.5,61,Mensual
-Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mall Open,22.6,61,Mensual
-Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,MUT,10.6,61,Mensual
-Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,36.9,61,Mensual
-Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,61.7,61,Mensual
-Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mallplaza,69.8,61,Mensual
-Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,45.1,61,Mensual
-Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,47.8,61,Mensual
-Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mall Open,78.5,61,Mensual
-Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,MUT,19.2,61,Mensual
-Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,46.7,61,Mensual
-Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Cenco Malls,75.1,60,Mensual
-Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mallplaza,34.2,60,Mensual
-Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mall Arauco,23.3,60,Mensual
-Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mall Vivo,72.2,60,Mensual
-Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mall Open,13.4,60,Mensual
-Dimensión entretención,Feb,Temuco,ZONA_REGIONES,MUT,13.7,60,Mensual
-Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mall Paseo,21.0,60,Mensual
-Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Cenco Malls,76.9,60,Mensual
-Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mallplaza,48.7,60,Mensual
-Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mall Arauco,34.4,60,Mensual
-Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mall Vivo,13.8,60,Mensual
-Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mall Open,27.0,60,Mensual
-Dimensión entretención,Feb,Osorno,ZONA_REGIONES,MUT,9.2,60,Mensual
-Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mall Paseo,29.0,60,Mensual
-Dimensión entretención,Feb,Total,Total,Cenco Malls,59.3,753,Mensual
-Dimensión entretención,Feb,Total,Total,Mallplaza,67.8,753,Mensual
-Dimensión entretención,Feb,Total,Total,Mall Arauco,54.7,753,Mensual
-Dimensión entretención,Feb,Total,Total,Mall Vivo,40.6,753,Mensual
-Dimensión entretención,Feb,Total,Total,Mall Open,32.9,753,Mensual
-Dimensión entretención,Feb,Total,Total,MUT,34.5,753,Mensual
-Dimensión entretención,Feb,Total,Total,Mall Paseo,36.5,753,Mensual
 Dimensión entretención,Mar,RM ORIENTE,ZONA_RM,Cenco Malls,54.1,75,Mensual
 Dimensión entretención,Mar,RM ORIENTE,ZONA_RM,Mallplaza,63.9,75,Mensual
 Dimensión entretención,Mar,RM ORIENTE,ZONA_RM,Mall Arauco,56.3,75,Mensual
@@ -846,83 +769,160 @@ Dimensión entretención,Dic,Total,Total,Mall Vivo,40.3,374,Mensual
 Dimensión entretención,Dic,Total,Total,Mall Open,31.4,374,Mensual
 Dimensión entretención,Dic,Total,Total,MUT,29.2,374,Mensual
 Dimensión entretención,Dic,Total,Total,Mall Paseo,37.7,374,Mensual
-Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,48.5,151,Mensual
-Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mallplaza,39.6,151,Mensual
-Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,49.0,151,Mensual
-Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,33.3,151,Mensual
-Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mall Open,26.0,151,Mensual
-Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,MUT,45.0,151,Mensual
-Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,27.7,151,Mensual
-Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,62.8,150,Mensual
-Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,74.4,150,Mensual
-Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,44.6,150,Mensual
-Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,40.7,150,Mensual
-Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,30.4,150,Mensual
-Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,MUT,40.5,150,Mensual
-Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,34.6,150,Mensual
-Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,52.3,150,Mensual
-Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,60.5,150,Mensual
-Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,61.9,150,Mensual
-Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,31.4,150,Mensual
-Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,22.8,150,Mensual
-Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,25.8,150,Mensual
-Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,21.9,150,Mensual
-Dimensión impecable,Feb,RM,ZONA2,Cenco Malls,55.2,451,Mensual
-Dimensión impecable,Feb,RM,ZONA2,Mallplaza,60.0,451,Mensual
-Dimensión impecable,Feb,RM,ZONA2,Mall Arauco,51.9,451,Mensual
-Dimensión impecable,Feb,RM,ZONA2,Mall Vivo,35.4,451,Mensual
-Dimensión impecable,Feb,RM,ZONA2,Mall Open,26.5,451,Mensual
-Dimensión impecable,Feb,RM,ZONA2,MUT,36.6,451,Mensual
-Dimensión impecable,Feb,RM,ZONA2,Mall Paseo,28.2,451,Mensual
-Dimensión impecable,Feb,Regiones,ZONA2,Cenco Malls,53.2,302,Mensual
-Dimensión impecable,Feb,Regiones,ZONA2,Mallplaza,49.9,302,Mensual
-Dimensión impecable,Feb,Regiones,ZONA2,Mall Arauco,37.1,302,Mensual
-Dimensión impecable,Feb,Regiones,ZONA2,Mall Vivo,27.9,302,Mensual
-Dimensión impecable,Feb,Regiones,ZONA2,Mall Open,30.7,302,Mensual
-Dimensión impecable,Feb,Regiones,ZONA2,MUT,14.6,302,Mensual
-Dimensión impecable,Feb,Regiones,ZONA2,Mall Paseo,33.4,302,Mensual
-Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,43.1,60,Mensual
-Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,37.3,60,Mensual
-Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,66.1,60,Mensual
-Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.9,60,Mensual
-Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,18.6,60,Mensual
-Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,MUT,12.5,60,Mensual
-Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,45.1,60,Mensual
-Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,28.0,61,Mensual
-Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,85.5,61,Mensual
-Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,28.8,61,Mensual
-Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,20.3,61,Mensual
-Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mall Open,15.8,61,Mensual
-Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,MUT,12.3,61,Mensual
-Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,35.9,61,Mensual
-Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,51.1,61,Mensual
-Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mallplaza,55.8,61,Mensual
-Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,34.6,61,Mensual
-Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,34.4,61,Mensual
-Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mall Open,82.6,61,Mensual
-Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,MUT,23.5,61,Mensual
-Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,43.0,61,Mensual
-Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Cenco Malls,75.8,60,Mensual
-Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mallplaza,29.0,60,Mensual
-Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mall Arauco,26.8,60,Mensual
-Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mall Vivo,61.5,60,Mensual
-Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mall Open,11.2,60,Mensual
-Dimensión impecable,Feb,Temuco,ZONA_REGIONES,MUT,10.9,60,Mensual
-Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mall Paseo,23.7,60,Mensual
-Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Cenco Malls,71.5,60,Mensual
-Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mallplaza,36.8,60,Mensual
-Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mall Arauco,30.5,60,Mensual
-Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mall Vivo,11.0,60,Mensual
-Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mall Open,22.7,60,Mensual
-Dimensión impecable,Feb,Osorno,ZONA_REGIONES,MUT,13.3,60,Mensual
-Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mall Paseo,18.0,60,Mensual
-Dimensión impecable,Feb,Total,Total,Cenco Malls,54.5,753,Mensual
-Dimensión impecable,Feb,Total,Total,Mallplaza,56.3,753,Mensual
-Dimensión impecable,Feb,Total,Total,Mall Arauco,46.4,753,Mensual
-Dimensión impecable,Feb,Total,Total,Mall Vivo,32.6,753,Mensual
-Dimensión impecable,Feb,Total,Total,Mall Open,28.1,753,Mensual
-Dimensión impecable,Feb,Total,Total,MUT,28.4,753,Mensual
-Dimensión impecable,Feb,Total,Total,Mall Paseo,30.2,753,Mensual
+Dimensión entretención,Ene,RM ORIENTE,ZONA_RM,Cenco Malls,63.1,62,Mensual
+Dimensión entretención,Ene,RM ORIENTE,ZONA_RM,Mallplaza,56.4,62,Mensual
+Dimensión entretención,Ene,RM ORIENTE,ZONA_RM,Mall Arauco,50.5,62,Mensual
+Dimensión entretención,Ene,RM ORIENTE,ZONA_RM,Mall Vivo,27.6,62,Mensual
+Dimensión entretención,Ene,RM ORIENTE,ZONA_RM,Mall Open,21.6,62,Mensual
+Dimensión entretención,Ene,RM ORIENTE,ZONA_RM,MUT,56.4,62,Mensual
+Dimensión entretención,Ene,RM ORIENTE,ZONA_RM,Mall Paseo,22.1,62,Mensual
+Dimensión entretención,Ene,RM SUR ORIENTE,ZONA_RM,Cenco Malls,58.6,54,Mensual
+Dimensión entretención,Ene,RM SUR ORIENTE,ZONA_RM,Mallplaza,76.0,54,Mensual
+Dimensión entretención,Ene,RM SUR ORIENTE,ZONA_RM,Mall Arauco,41.9,54,Mensual
+Dimensión entretención,Ene,RM SUR ORIENTE,ZONA_RM,Mall Vivo,46.3,54,Mensual
+Dimensión entretención,Ene,RM SUR ORIENTE,ZONA_RM,Mall Open,28.1,54,Mensual
+Dimensión entretención,Ene,RM SUR ORIENTE,ZONA_RM,MUT,47.2,54,Mensual
+Dimensión entretención,Ene,RM SUR ORIENTE,ZONA_RM,Mall Paseo,36.9,54,Mensual
+Dimensión entretención,Ene,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,52.2,103,Mensual
+Dimensión entretención,Ene,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,56.1,103,Mensual
+Dimensión entretención,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,63.2,103,Mensual
+Dimensión entretención,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,29.6,103,Mensual
+Dimensión entretención,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Open,17.2,103,Mensual
+Dimensión entretención,Ene,RM CENTRO PONIENTE,ZONA_RM,MUT,31.2,103,Mensual
+Dimensión entretención,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,31.5,103,Mensual
+Dimensión entretención,Ene,RM,ZONA2,Cenco Malls,57.6,219,Mensual
+Dimensión entretención,Ene,RM,ZONA2,Mallplaza,62.8,219,Mensual
+Dimensión entretención,Ene,RM,ZONA2,Mall Arauco,52.3,219,Mensual
+Dimensión entretención,Ene,RM,ZONA2,Mall Vivo,34.5,219,Mensual
+Dimensión entretención,Ene,RM,ZONA2,Mall Open,22.1,219,Mensual
+Dimensión entretención,Ene,RM,ZONA2,MUT,44.1,219,Mensual
+Dimensión entretención,Ene,RM,ZONA2,Mall Paseo,30.4,219,Mensual
+Dimensión entretención,Ene,Regiones,ZONA2,Cenco Malls,62.4,159,Mensual
+Dimensión entretención,Ene,Regiones,ZONA2,Mallplaza,59.8,159,Mensual
+Dimensión entretención,Ene,Regiones,ZONA2,Mall Arauco,57.8,159,Mensual
+Dimensión entretención,Ene,Regiones,ZONA2,Mall Vivo,52.7,159,Mensual
+Dimensión entretención,Ene,Regiones,ZONA2,Mall Open,43.2,159,Mensual
+Dimensión entretención,Ene,Regiones,ZONA2,MUT,0.0,159,Mensual
+Dimensión entretención,Ene,Regiones,ZONA2,Mall Paseo,42.7,159,Mensual
+Dimensión entretención,Ene,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,64.4,61,Mensual
+Dimensión entretención,Ene,Gran Valparaíso,ZONA_REGIONES,Mallplaza,57.3,61,Mensual
+Dimensión entretención,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,79.7,61,Mensual
+Dimensión entretención,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,41.1,61,Mensual
+Dimensión entretención,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Open,38.5,61,Mensual
+Dimensión entretención,Ene,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,61,Mensual
+Dimensión entretención,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,53.9,61,Mensual
+Dimensión entretención,Ene,Antofagasta,ZONA_REGIONES,Cenco Malls,38.1,21,Mensual
+Dimensión entretención,Ene,Antofagasta,ZONA_REGIONES,Mallplaza,81.7,21,Mensual
+Dimensión entretención,Ene,Antofagasta,ZONA_REGIONES,Mall Arauco,39.9,21,Mensual
+Dimensión entretención,Ene,Antofagasta,ZONA_REGIONES,Mall Vivo,27.8,21,Mensual
+Dimensión entretención,Ene,Antofagasta,ZONA_REGIONES,Mall Open,33.5,21,Mensual
+Dimensión entretención,Ene,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Mensual
+Dimensión entretención,Ene,Antofagasta,ZONA_REGIONES,Mall Paseo,48.5,21,Mensual
+Dimensión entretención,Ene,Rancagua,ZONA_REGIONES,Cenco Malls,55.5,23,Mensual
+Dimensión entretención,Ene,Rancagua,ZONA_REGIONES,Mallplaza,64.1,23,Mensual
+Dimensión entretención,Ene,Rancagua,ZONA_REGIONES,Mall Arauco,42.8,23,Mensual
+Dimensión entretención,Ene,Rancagua,ZONA_REGIONES,Mall Vivo,72.4,23,Mensual
+Dimensión entretención,Ene,Rancagua,ZONA_REGIONES,Mall Open,72.0,23,Mensual
+Dimensión entretención,Ene,Rancagua,ZONA_REGIONES,MUT,0.0,23,Mensual
+Dimensión entretención,Ene,Rancagua,ZONA_REGIONES,Mall Paseo,37.0,23,Mensual
+Dimensión entretención,Ene,Temuco,ZONA_REGIONES,Cenco Malls,82.7,40,Mensual
+Dimensión entretención,Ene,Temuco,ZONA_REGIONES,Mallplaza,45.3,40,Mensual
+Dimensión entretención,Ene,Temuco,ZONA_REGIONES,Mall Arauco,60.2,40,Mensual
+Dimensión entretención,Ene,Temuco,ZONA_REGIONES,Mall Vivo,64.2,40,Mensual
+Dimensión entretención,Ene,Temuco,ZONA_REGIONES,Mall Open,17.5,40,Mensual
+Dimensión entretención,Ene,Temuco,ZONA_REGIONES,MUT,0.0,40,Mensual
+Dimensión entretención,Ene,Temuco,ZONA_REGIONES,Mall Paseo,30.7,40,Mensual
+Dimensión entretención,Ene,Osorno,ZONA_REGIONES,Cenco Malls,66.5,14,Mensual
+Dimensión entretención,Ene,Osorno,ZONA_REGIONES,Mallplaza,54.5,14,Mensual
+Dimensión entretención,Ene,Osorno,ZONA_REGIONES,Mall Arauco,52.8,14,Mensual
+Dimensión entretención,Ene,Osorno,ZONA_REGIONES,Mall Vivo,22.3,14,Mensual
+Dimensión entretención,Ene,Osorno,ZONA_REGIONES,Mall Open,41.3,14,Mensual
+Dimensión entretención,Ene,Osorno,ZONA_REGIONES,MUT,0.0,14,Mensual
+Dimensión entretención,Ene,Osorno,ZONA_REGIONES,Mall Paseo,47.4,14,Mensual
+Dimensión entretención,Ene,Total,Total,Cenco Malls,59.4,378,Mensual
+Dimensión entretención,Ene,Total,Total,Mallplaza,61.7,378,Mensual
+Dimensión entretención,Ene,Total,Total,Mall Arauco,54.3,378,Mensual
+Dimensión entretención,Ene,Total,Total,Mall Vivo,41.2,378,Mensual
+Dimensión entretención,Ene,Total,Total,Mall Open,30.0,378,Mensual
+Dimensión entretención,Ene,Total,Total,MUT,27.7,378,Mensual
+Dimensión entretención,Ene,Total,Total,Mall Paseo,35.0,378,Mensual
+Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,72.0,87,Mensual
+Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mallplaza,60.0,87,Mensual
+Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,62.7,87,Mensual
+Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,47.6,87,Mensual
+Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mall Open,31.0,87,Mensual
+Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,MUT,63.9,87,Mensual
+Dimensión entretención,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,34.0,87,Mensual
+Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,55.9,116,Mensual
+Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,86.4,116,Mensual
+Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,44.9,116,Mensual
+Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,49.1,116,Mensual
+Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,21.2,116,Mensual
+Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,MUT,42.0,116,Mensual
+Dimensión entretención,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,38.6,116,Mensual
+Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,54.7,87,Mensual
+Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,74.3,87,Mensual
+Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,58.0,87,Mensual
+Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,32.0,87,Mensual
+Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,16.5,87,Mensual
+Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,40.4,87,Mensual
+Dimensión entretención,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,30.3,87,Mensual
+Dimensión entretención,Feb,RM,ZONA2,Cenco Malls,60.3,290,Mensual
+Dimensión entretención,Feb,RM,ZONA2,Mallplaza,74.0,290,Mensual
+Dimensión entretención,Feb,RM,ZONA2,Mall Arauco,55.1,290,Mensual
+Dimensión entretención,Feb,RM,ZONA2,Mall Vivo,42.4,290,Mensual
+Dimensión entretención,Feb,RM,ZONA2,Mall Open,22.4,290,Mensual
+Dimensión entretención,Feb,RM,ZONA2,MUT,48.1,290,Mensual
+Dimensión entretención,Feb,RM,ZONA2,Mall Paseo,34.2,290,Mensual
+Dimensión entretención,Feb,Regiones,ZONA2,Cenco Malls,63.8,86,Mensual
+Dimensión entretención,Feb,Regiones,ZONA2,Mallplaza,43.3,86,Mensual
+Dimensión entretención,Feb,Regiones,ZONA2,Mall Arauco,47.2,86,Mensual
+Dimensión entretención,Feb,Regiones,ZONA2,Mall Vivo,35.0,86,Mensual
+Dimensión entretención,Feb,Regiones,ZONA2,Mall Open,35.4,86,Mensual
+Dimensión entretención,Feb,Regiones,ZONA2,MUT,0.0,86,Mensual
+Dimensión entretención,Feb,Regiones,ZONA2,Mall Paseo,43.2,86,Mensual
+Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,57.2,18,Mensual
+Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,34.1,18,Mensual
+Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,60.6,18,Mensual
+Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,28.8,18,Mensual
+Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,19.6,18,Mensual
+Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,18,Mensual
+Dimensión entretención,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,64.0,18,Mensual
+Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,6.3,8,Mensual
+Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,65.2,8,Mensual
+Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,46.4,8,Mensual
+Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,6.3,8,Mensual
+Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mall Open,6.3,8,Mensual
+Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,MUT,0.0,8,Mensual
+Dimensión entretención,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,17.1,8,Mensual
+Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,79.4,27,Mensual
+Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mallplaza,44.2,27,Mensual
+Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,38.4,27,Mensual
+Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,40.5,27,Mensual
+Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mall Open,77.6,27,Mensual
+Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,MUT,0.0,27,Mensual
+Dimensión entretención,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,42.3,27,Mensual
+Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Cenco Malls,78.9,31,Mensual
+Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mallplaza,42.1,31,Mensual
+Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mall Arauco,42.9,31,Mensual
+Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mall Vivo,52.7,31,Mensual
+Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mall Open,26.4,31,Mensual
+Dimensión entretención,Feb,Temuco,ZONA_REGIONES,MUT,0.0,31,Mensual
+Dimensión entretención,Feb,Temuco,ZONA_REGIONES,Mall Paseo,19.6,31,Mensual
+Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Cenco Malls,100.0,2,Mensual
+Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mallplaza,39.9,2,Mensual
+Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mall Arauco,39.9,2,Mensual
+Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mall Vivo,39.9,2,Mensual
+Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mall Open,0.0,2,Mensual
+Dimensión entretención,Feb,Osorno,ZONA_REGIONES,MUT,0.0,2,Mensual
+Dimensión entretención,Feb,Osorno,ZONA_REGIONES,Mall Paseo,100.0,2,Mensual
+Dimensión entretención,Feb,Total,Total,Cenco Malls,61.6,376,Mensual
+Dimensión entretención,Feb,Total,Total,Mallplaza,62.6,376,Mensual
+Dimensión entretención,Feb,Total,Total,Mall Arauco,52.2,376,Mensual
+Dimensión entretención,Feb,Total,Total,Mall Vivo,39.6,376,Mensual
+Dimensión entretención,Feb,Total,Total,Mall Open,27.3,376,Mensual
+Dimensión entretención,Feb,Total,Total,MUT,30.2,376,Mensual
+Dimensión entretención,Feb,Total,Total,Mall Paseo,37.5,376,Mensual
 Dimensión impecable,Mar,RM ORIENTE,ZONA_RM,Cenco Malls,55.5,75,Mensual
 Dimensión impecable,Mar,RM ORIENTE,ZONA_RM,Mallplaza,53.4,75,Mensual
 Dimensión impecable,Mar,RM ORIENTE,ZONA_RM,Mall Arauco,53.3,75,Mensual
@@ -1693,83 +1693,160 @@ Dimensión impecable,Dic,Total,Total,Mall Vivo,32.0,374,Mensual
 Dimensión impecable,Dic,Total,Total,Mall Open,29.6,374,Mensual
 Dimensión impecable,Dic,Total,Total,MUT,23.7,374,Mensual
 Dimensión impecable,Dic,Total,Total,Mall Paseo,27.5,374,Mensual
-Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,50.9,151,Mensual
-Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mallplaza,43.2,151,Mensual
-Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,48.4,151,Mensual
-Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,28.4,151,Mensual
-Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mall Open,23.7,151,Mensual
-Dimensión humana,Feb,RM ORIENTE,ZONA_RM,MUT,41.1,151,Mensual
-Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,25.1,151,Mensual
-Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,56.0,150,Mensual
-Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,74.0,150,Mensual
-Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,37.1,150,Mensual
-Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,38.6,150,Mensual
-Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,28.0,150,Mensual
-Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,MUT,38.7,150,Mensual
-Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,31.0,150,Mensual
-Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,44.8,150,Mensual
-Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,53.6,150,Mensual
-Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,52.5,150,Mensual
-Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,31.2,150,Mensual
-Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,20.2,150,Mensual
-Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,23.9,150,Mensual
-Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,14.7,150,Mensual
-Dimensión humana,Feb,RM,ZONA2,Cenco Malls,50.6,451,Mensual
-Dimensión humana,Feb,RM,ZONA2,Mallplaza,58.5,451,Mensual
-Dimensión humana,Feb,RM,ZONA2,Mall Arauco,45.6,451,Mensual
-Dimensión humana,Feb,RM,ZONA2,Mall Vivo,33.2,451,Mensual
-Dimensión humana,Feb,RM,ZONA2,Mall Open,24.1,451,Mensual
-Dimensión humana,Feb,RM,ZONA2,MUT,34.1,451,Mensual
-Dimensión humana,Feb,RM,ZONA2,Mall Paseo,23.7,451,Mensual
-Dimensión humana,Feb,Regiones,ZONA2,Cenco Malls,48.6,302,Mensual
-Dimensión humana,Feb,Regiones,ZONA2,Mallplaza,47.0,302,Mensual
-Dimensión humana,Feb,Regiones,ZONA2,Mall Arauco,36.4,302,Mensual
-Dimensión humana,Feb,Regiones,ZONA2,Mall Vivo,28.0,302,Mensual
-Dimensión humana,Feb,Regiones,ZONA2,Mall Open,24.5,302,Mensual
-Dimensión humana,Feb,Regiones,ZONA2,MUT,9.7,302,Mensual
-Dimensión humana,Feb,Regiones,ZONA2,Mall Paseo,33.2,302,Mensual
-Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,43.8,60,Mensual
-Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,40.6,60,Mensual
-Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,65.1,60,Mensual
-Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,20.1,60,Mensual
-Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,13.1,60,Mensual
-Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,MUT,11.3,60,Mensual
-Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,56.6,60,Mensual
-Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,34.5,61,Mensual
-Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,74.1,61,Mensual
-Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,32.9,61,Mensual
-Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,19.9,61,Mensual
-Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mall Open,18.9,61,Mensual
-Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,MUT,6.9,61,Mensual
-Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,32.6,61,Mensual
-Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,43.9,61,Mensual
-Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mallplaza,50.8,61,Mensual
-Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,31.6,61,Mensual
-Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,36.7,61,Mensual
-Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mall Open,64.0,61,Mensual
-Dimensión humana,Feb,Rancagua,ZONA_REGIONES,MUT,14.0,61,Mensual
-Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,38.1,61,Mensual
-Dimensión humana,Feb,Temuco,ZONA_REGIONES,Cenco Malls,63.5,60,Mensual
-Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mallplaza,23.5,60,Mensual
-Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mall Arauco,22.6,60,Mensual
-Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mall Vivo,53.2,60,Mensual
-Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mall Open,13.0,60,Mensual
-Dimensión humana,Feb,Temuco,ZONA_REGIONES,MUT,13.1,60,Mensual
-Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mall Paseo,10.9,60,Mensual
-Dimensión humana,Feb,Osorno,ZONA_REGIONES,Cenco Malls,59.6,60,Mensual
-Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mallplaza,42.5,60,Mensual
-Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mall Arauco,30.4,60,Mensual
-Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mall Vivo,9.8,60,Mensual
-Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mall Open,10.3,60,Mensual
-Dimensión humana,Feb,Osorno,ZONA_REGIONES,MUT,2.9,60,Mensual
-Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mall Paseo,27.3,60,Mensual
-Dimensión humana,Feb,Total,Total,Cenco Malls,49.9,753,Mensual
-Dimensión humana,Feb,Total,Total,Mallplaza,54.2,753,Mensual
-Dimensión humana,Feb,Total,Total,Mall Arauco,42.2,753,Mensual
-Dimensión humana,Feb,Total,Total,Mall Vivo,31.3,753,Mensual
-Dimensión humana,Feb,Total,Total,Mall Open,24.2,753,Mensual
-Dimensión humana,Feb,Total,Total,MUT,25.1,753,Mensual
-Dimensión humana,Feb,Total,Total,Mall Paseo,27.2,753,Mensual
+Dimensión impecable,Ene,RM ORIENTE,ZONA_RM,Cenco Malls,57.5,62,Mensual
+Dimensión impecable,Ene,RM ORIENTE,ZONA_RM,Mallplaza,50.5,62,Mensual
+Dimensión impecable,Ene,RM ORIENTE,ZONA_RM,Mall Arauco,45.0,62,Mensual
+Dimensión impecable,Ene,RM ORIENTE,ZONA_RM,Mall Vivo,29.6,62,Mensual
+Dimensión impecable,Ene,RM ORIENTE,ZONA_RM,Mall Open,23.3,62,Mensual
+Dimensión impecable,Ene,RM ORIENTE,ZONA_RM,MUT,47.8,62,Mensual
+Dimensión impecable,Ene,RM ORIENTE,ZONA_RM,Mall Paseo,18.9,62,Mensual
+Dimensión impecable,Ene,RM SUR ORIENTE,ZONA_RM,Cenco Malls,53.2,54,Mensual
+Dimensión impecable,Ene,RM SUR ORIENTE,ZONA_RM,Mallplaza,68.5,54,Mensual
+Dimensión impecable,Ene,RM SUR ORIENTE,ZONA_RM,Mall Arauco,36.2,54,Mensual
+Dimensión impecable,Ene,RM SUR ORIENTE,ZONA_RM,Mall Vivo,39.6,54,Mensual
+Dimensión impecable,Ene,RM SUR ORIENTE,ZONA_RM,Mall Open,23.1,54,Mensual
+Dimensión impecable,Ene,RM SUR ORIENTE,ZONA_RM,MUT,35.6,54,Mensual
+Dimensión impecable,Ene,RM SUR ORIENTE,ZONA_RM,Mall Paseo,36.8,54,Mensual
+Dimensión impecable,Ene,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,46.6,103,Mensual
+Dimensión impecable,Ene,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,47.2,103,Mensual
+Dimensión impecable,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,58.3,103,Mensual
+Dimensión impecable,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,29.3,103,Mensual
+Dimensión impecable,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Open,18.9,103,Mensual
+Dimensión impecable,Ene,RM CENTRO PONIENTE,ZONA_RM,MUT,27.9,103,Mensual
+Dimensión impecable,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,19.4,103,Mensual
+Dimensión impecable,Ene,RM,ZONA2,Cenco Malls,52.0,219,Mensual
+Dimensión impecable,Ene,RM,ZONA2,Mallplaza,55.2,219,Mensual
+Dimensión impecable,Ene,RM,ZONA2,Mall Arauco,47.0,219,Mensual
+Dimensión impecable,Ene,RM,ZONA2,Mall Vivo,32.8,219,Mensual
+Dimensión impecable,Ene,RM,ZONA2,Mall Open,21.6,219,Mensual
+Dimensión impecable,Ene,RM,ZONA2,MUT,36.5,219,Mensual
+Dimensión impecable,Ene,RM,ZONA2,Mall Paseo,25.0,219,Mensual
+Dimensión impecable,Ene,Regiones,ZONA2,Cenco Malls,59.9,159,Mensual
+Dimensión impecable,Ene,Regiones,ZONA2,Mallplaza,50.9,159,Mensual
+Dimensión impecable,Ene,Regiones,ZONA2,Mall Arauco,38.5,159,Mensual
+Dimensión impecable,Ene,Regiones,ZONA2,Mall Vivo,38.4,159,Mensual
+Dimensión impecable,Ene,Regiones,ZONA2,Mall Open,37.5,159,Mensual
+Dimensión impecable,Ene,Regiones,ZONA2,MUT,0.0,159,Mensual
+Dimensión impecable,Ene,Regiones,ZONA2,Mall Paseo,29.1,159,Mensual
+Dimensión impecable,Ene,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,58.1,61,Mensual
+Dimensión impecable,Ene,Gran Valparaíso,ZONA_REGIONES,Mallplaza,50.7,61,Mensual
+Dimensión impecable,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,68.1,61,Mensual
+Dimensión impecable,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,21.9,61,Mensual
+Dimensión impecable,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Open,37.7,61,Mensual
+Dimensión impecable,Ene,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,61,Mensual
+Dimensión impecable,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,47.5,61,Mensual
+Dimensión impecable,Ene,Antofagasta,ZONA_REGIONES,Cenco Malls,51.0,21,Mensual
+Dimensión impecable,Ene,Antofagasta,ZONA_REGIONES,Mallplaza,85.3,21,Mensual
+Dimensión impecable,Ene,Antofagasta,ZONA_REGIONES,Mall Arauco,34.6,21,Mensual
+Dimensión impecable,Ene,Antofagasta,ZONA_REGIONES,Mall Vivo,27.8,21,Mensual
+Dimensión impecable,Ene,Antofagasta,ZONA_REGIONES,Mall Open,25.3,21,Mensual
+Dimensión impecable,Ene,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Mensual
+Dimensión impecable,Ene,Antofagasta,ZONA_REGIONES,Mall Paseo,40.6,21,Mensual
+Dimensión impecable,Ene,Rancagua,ZONA_REGIONES,Cenco Malls,50.8,23,Mensual
+Dimensión impecable,Ene,Rancagua,ZONA_REGIONES,Mallplaza,47.3,23,Mensual
+Dimensión impecable,Ene,Rancagua,ZONA_REGIONES,Mall Arauco,6.4,23,Mensual
+Dimensión impecable,Ene,Rancagua,ZONA_REGIONES,Mall Vivo,52.3,23,Mensual
+Dimensión impecable,Ene,Rancagua,ZONA_REGIONES,Mall Open,62.4,23,Mensual
+Dimensión impecable,Ene,Rancagua,ZONA_REGIONES,MUT,0.0,23,Mensual
+Dimensión impecable,Ene,Rancagua,ZONA_REGIONES,Mall Paseo,13.0,23,Mensual
+Dimensión impecable,Ene,Temuco,ZONA_REGIONES,Cenco Malls,78.5,40,Mensual
+Dimensión impecable,Ene,Temuco,ZONA_REGIONES,Mallplaza,37.3,40,Mensual
+Dimensión impecable,Ene,Temuco,ZONA_REGIONES,Mall Arauco,42.2,40,Mensual
+Dimensión impecable,Ene,Temuco,ZONA_REGIONES,Mall Vivo,53.7,40,Mensual
+Dimensión impecable,Ene,Temuco,ZONA_REGIONES,Mall Open,14.3,40,Mensual
+Dimensión impecable,Ene,Temuco,ZONA_REGIONES,MUT,0.0,40,Mensual
+Dimensión impecable,Ene,Temuco,ZONA_REGIONES,Mall Paseo,18.9,40,Mensual
+Dimensión impecable,Ene,Osorno,ZONA_REGIONES,Cenco Malls,66.5,14,Mensual
+Dimensión impecable,Ene,Osorno,ZONA_REGIONES,Mallplaza,41.5,14,Mensual
+Dimensión impecable,Ene,Osorno,ZONA_REGIONES,Mall Arauco,45.5,14,Mensual
+Dimensión impecable,Ene,Osorno,ZONA_REGIONES,Mall Vivo,15.0,14,Mensual
+Dimensión impecable,Ene,Osorno,ZONA_REGIONES,Mall Open,25.1,14,Mensual
+Dimensión impecable,Ene,Osorno,ZONA_REGIONES,MUT,0.0,14,Mensual
+Dimensión impecable,Ene,Osorno,ZONA_REGIONES,Mall Paseo,27.3,14,Mensual
+Dimensión impecable,Ene,Total,Total,Cenco Malls,55.0,378,Mensual
+Dimensión impecable,Ene,Total,Total,Mallplaza,53.6,378,Mensual
+Dimensión impecable,Ene,Total,Total,Mall Arauco,43.8,378,Mensual
+Dimensión impecable,Ene,Total,Total,Mall Vivo,34.9,378,Mensual
+Dimensión impecable,Ene,Total,Total,Mall Open,27.5,378,Mensual
+Dimensión impecable,Ene,Total,Total,MUT,22.9,378,Mensual
+Dimensión impecable,Ene,Total,Total,Mall Paseo,26.5,378,Mensual
+Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,66.5,87,Mensual
+Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mallplaza,49.6,87,Mensual
+Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,52.1,87,Mensual
+Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,39.8,87,Mensual
+Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mall Open,34.9,87,Mensual
+Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,MUT,40.3,87,Mensual
+Dimensión impecable,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,26.0,87,Mensual
+Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,54.9,116,Mensual
+Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,84.9,116,Mensual
+Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,42.6,116,Mensual
+Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,39.2,116,Mensual
+Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,26.9,116,Mensual
+Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,MUT,37.5,116,Mensual
+Dimensión impecable,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,29.8,116,Mensual
+Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,45.5,87,Mensual
+Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,45.6,87,Mensual
+Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,46.0,87,Mensual
+Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,23.1,87,Mensual
+Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,20.4,87,Mensual
+Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,36.4,87,Mensual
+Dimensión impecable,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,25.0,87,Mensual
+Dimensión impecable,Feb,RM,ZONA2,Cenco Malls,55.0,290,Mensual
+Dimensión impecable,Feb,RM,ZONA2,Mallplaza,59.8,290,Mensual
+Dimensión impecable,Feb,RM,ZONA2,Mall Arauco,46.7,290,Mensual
+Dimensión impecable,Feb,RM,ZONA2,Mall Vivo,33.5,290,Mensual
+Dimensión impecable,Feb,RM,ZONA2,Mall Open,26.9,290,Mensual
+Dimensión impecable,Feb,RM,ZONA2,MUT,38.0,290,Mensual
+Dimensión impecable,Feb,RM,ZONA2,Mall Paseo,26.9,290,Mensual
+Dimensión impecable,Feb,Regiones,ZONA2,Cenco Malls,59.7,86,Mensual
+Dimensión impecable,Feb,Regiones,ZONA2,Mallplaza,45.3,86,Mensual
+Dimensión impecable,Feb,Regiones,ZONA2,Mall Arauco,37.6,86,Mensual
+Dimensión impecable,Feb,Regiones,ZONA2,Mall Vivo,29.1,86,Mensual
+Dimensión impecable,Feb,Regiones,ZONA2,Mall Open,24.6,86,Mensual
+Dimensión impecable,Feb,Regiones,ZONA2,MUT,0.0,86,Mensual
+Dimensión impecable,Feb,Regiones,ZONA2,Mall Paseo,29.5,86,Mensual
+Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,47.9,18,Mensual
+Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,49.3,18,Mensual
+Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,49.1,18,Mensual
+Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,7.4,18,Mensual
+Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,15.7,18,Mensual
+Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,18,Mensual
+Dimensión impecable,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,52.6,18,Mensual
+Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,3.1,8,Mensual
+Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,62.0,8,Mensual
+Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,43.2,8,Mensual
+Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,3.1,8,Mensual
+Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mall Open,3.1,8,Mensual
+Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,MUT,0.0,8,Mensual
+Dimensión impecable,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,17.1,8,Mensual
+Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,81.0,27,Mensual
+Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mallplaza,46.5,27,Mensual
+Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,30.5,27,Mensual
+Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,42.9,27,Mensual
+Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mall Open,49.4,27,Mensual
+Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,MUT,0.0,27,Mensual
+Dimensión impecable,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,17.7,27,Mensual
+Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Cenco Malls,72.6,31,Mensual
+Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mallplaza,29.0,31,Mensual
+Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mall Arauco,36.4,31,Mensual
+Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mall Vivo,53.7,31,Mensual
+Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mall Open,21.9,31,Mensual
+Dimensión impecable,Feb,Temuco,ZONA_REGIONES,MUT,0.0,31,Mensual
+Dimensión impecable,Feb,Temuco,ZONA_REGIONES,Mall Paseo,15.0,31,Mensual
+Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Cenco Malls,100.0,2,Mensual
+Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mallplaza,39.9,2,Mensual
+Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mall Arauco,0.0,2,Mensual
+Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mall Vivo,39.9,2,Mensual
+Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mall Open,0.0,2,Mensual
+Dimensión impecable,Feb,Osorno,ZONA_REGIONES,MUT,0.0,2,Mensual
+Dimensión impecable,Feb,Osorno,ZONA_REGIONES,Mall Paseo,60.1,2,Mensual
+Dimensión impecable,Feb,Total,Total,Cenco Malls,56.7,376,Mensual
+Dimensión impecable,Feb,Total,Total,Mallplaza,54.4,376,Mensual
+Dimensión impecable,Feb,Total,Total,Mall Arauco,43.3,376,Mensual
+Dimensión impecable,Feb,Total,Total,Mall Vivo,31.9,376,Mensual
+Dimensión impecable,Feb,Total,Total,Mall Open,26.0,376,Mensual
+Dimensión impecable,Feb,Total,Total,MUT,23.9,376,Mensual
+Dimensión impecable,Feb,Total,Total,Mall Paseo,27.9,376,Mensual
 Dimensión humana,Mar,RM ORIENTE,ZONA_RM,Cenco Malls,42.2,75,Mensual
 Dimensión humana,Mar,RM ORIENTE,ZONA_RM,Mallplaza,50.5,75,Mensual
 Dimensión humana,Mar,RM ORIENTE,ZONA_RM,Mall Arauco,45.9,75,Mensual
@@ -2540,83 +2617,160 @@ Dimensión humana,Dic,Total,Total,Mall Vivo,35.0,374,Mensual
 Dimensión humana,Dic,Total,Total,Mall Open,26.5,374,Mensual
 Dimensión humana,Dic,Total,Total,MUT,22.7,374,Mensual
 Dimensión humana,Dic,Total,Total,Mall Paseo,27.9,374,Mensual
-Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,40.2,151,Mensual
-Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mallplaza,38.7,151,Mensual
-Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,35.2,151,Mensual
-Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,25.9,151,Mensual
-Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mall Open,24.3,151,Mensual
-Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,MUT,51.6,151,Mensual
-Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,19.2,151,Mensual
-Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,54.0,150,Mensual
-Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,66.6,150,Mensual
-Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,33.9,150,Mensual
-Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,36.3,150,Mensual
-Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,26.8,150,Mensual
-Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,MUT,40.3,150,Mensual
-Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,37.9,150,Mensual
-Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,47.5,150,Mensual
-Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,57.4,150,Mensual
-Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,52.9,150,Mensual
-Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,30.0,150,Mensual
-Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,22.6,150,Mensual
-Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,30.2,150,Mensual
-Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,22.8,150,Mensual
-Dimensión bienestar,Feb,RM,ZONA2,Cenco Malls,48.0,451,Mensual
-Dimensión bienestar,Feb,RM,ZONA2,Mallplaza,55.8,451,Mensual
-Dimensión bienestar,Feb,RM,ZONA2,Mall Arauco,40.9,451,Mensual
-Dimensión bienestar,Feb,RM,ZONA2,Mall Vivo,31.3,451,Mensual
-Dimensión bienestar,Feb,RM,ZONA2,Mall Open,24.7,451,Mensual
-Dimensión bienestar,Feb,RM,ZONA2,MUT,39.8,451,Mensual
-Dimensión bienestar,Feb,RM,ZONA2,Mall Paseo,27.5,451,Mensual
-Dimensión bienestar,Feb,Regiones,ZONA2,Cenco Malls,49.5,302,Mensual
-Dimensión bienestar,Feb,Regiones,ZONA2,Mallplaza,48.1,302,Mensual
-Dimensión bienestar,Feb,Regiones,ZONA2,Mall Arauco,35.9,302,Mensual
-Dimensión bienestar,Feb,Regiones,ZONA2,Mall Vivo,29.1,302,Mensual
-Dimensión bienestar,Feb,Regiones,ZONA2,Mall Open,25.9,302,Mensual
-Dimensión bienestar,Feb,Regiones,ZONA2,MUT,12.6,302,Mensual
-Dimensión bienestar,Feb,Regiones,ZONA2,Mall Paseo,31.7,302,Mensual
-Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,39.4,60,Mensual
-Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,37.2,60,Mensual
-Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,61.6,60,Mensual
-Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,21.2,60,Mensual
-Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,17.6,60,Mensual
-Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,MUT,10.6,60,Mensual
-Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,46.0,60,Mensual
-Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,34.4,61,Mensual
-Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,79.8,61,Mensual
-Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,31.8,61,Mensual
-Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,23.4,61,Mensual
-Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mall Open,21.6,61,Mensual
-Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,MUT,12.6,61,Mensual
-Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,33.8,61,Mensual
-Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,41.8,61,Mensual
-Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mallplaza,53.3,61,Mensual
-Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,37.6,61,Mensual
-Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,40.4,61,Mensual
-Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mall Open,70.2,61,Mensual
-Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,MUT,23.3,61,Mensual
-Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,33.6,61,Mensual
-Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Cenco Malls,68.6,60,Mensual
-Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mallplaza,30.6,60,Mensual
-Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mall Arauco,22.1,60,Mensual
-Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mall Vivo,48.6,60,Mensual
-Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mall Open,9.3,60,Mensual
-Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,MUT,7.4,60,Mensual
-Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mall Paseo,18.7,60,Mensual
-Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Cenco Malls,66.1,60,Mensual
-Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mallplaza,34.7,60,Mensual
-Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mall Arauco,26.8,60,Mensual
-Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mall Vivo,11.2,60,Mensual
-Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mall Open,7.2,60,Mensual
-Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,MUT,8.2,60,Mensual
-Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mall Paseo,26.1,60,Mensual
-Dimensión bienestar,Feb,Total,Total,Cenco Malls,48.5,753,Mensual
-Dimensión bienestar,Feb,Total,Total,Mallplaza,52.9,753,Mensual
-Dimensión bienestar,Feb,Total,Total,Mall Arauco,39.1,753,Mensual
-Dimensión bienestar,Feb,Total,Total,Mall Vivo,30.5,753,Mensual
-Dimensión bienestar,Feb,Total,Total,Mall Open,25.1,753,Mensual
-Dimensión bienestar,Feb,Total,Total,MUT,29.7,753,Mensual
-Dimensión bienestar,Feb,Total,Total,Mall Paseo,29.1,753,Mensual
+Dimensión humana,Ene,RM ORIENTE,ZONA_RM,Cenco Malls,48.9,62,Mensual
+Dimensión humana,Ene,RM ORIENTE,ZONA_RM,Mallplaza,50.1,62,Mensual
+Dimensión humana,Ene,RM ORIENTE,ZONA_RM,Mall Arauco,32.1,62,Mensual
+Dimensión humana,Ene,RM ORIENTE,ZONA_RM,Mall Vivo,18.5,62,Mensual
+Dimensión humana,Ene,RM ORIENTE,ZONA_RM,Mall Open,15.2,62,Mensual
+Dimensión humana,Ene,RM ORIENTE,ZONA_RM,MUT,46.2,62,Mensual
+Dimensión humana,Ene,RM ORIENTE,ZONA_RM,Mall Paseo,13.1,62,Mensual
+Dimensión humana,Ene,RM SUR ORIENTE,ZONA_RM,Cenco Malls,53.4,54,Mensual
+Dimensión humana,Ene,RM SUR ORIENTE,ZONA_RM,Mallplaza,70.7,54,Mensual
+Dimensión humana,Ene,RM SUR ORIENTE,ZONA_RM,Mall Arauco,28.0,54,Mensual
+Dimensión humana,Ene,RM SUR ORIENTE,ZONA_RM,Mall Vivo,42.6,54,Mensual
+Dimensión humana,Ene,RM SUR ORIENTE,ZONA_RM,Mall Open,29.3,54,Mensual
+Dimensión humana,Ene,RM SUR ORIENTE,ZONA_RM,MUT,26.7,54,Mensual
+Dimensión humana,Ene,RM SUR ORIENTE,ZONA_RM,Mall Paseo,33.1,54,Mensual
+Dimensión humana,Ene,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,35.3,103,Mensual
+Dimensión humana,Ene,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,45.6,103,Mensual
+Dimensión humana,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,50.6,103,Mensual
+Dimensión humana,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,28.8,103,Mensual
+Dimensión humana,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Open,18.4,103,Mensual
+Dimensión humana,Ene,RM CENTRO PONIENTE,ZONA_RM,MUT,24.5,103,Mensual
+Dimensión humana,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,22.1,103,Mensual
+Dimensión humana,Ene,RM,ZONA2,Cenco Malls,45.4,219,Mensual
+Dimensión humana,Ene,RM,ZONA2,Mallplaza,55.2,219,Mensual
+Dimensión humana,Ene,RM,ZONA2,Mall Arauco,37.6,219,Mensual
+Dimensión humana,Ene,RM,ZONA2,Mall Vivo,30.2,219,Mensual
+Dimensión humana,Ene,RM,ZONA2,Mall Open,21.0,219,Mensual
+Dimensión humana,Ene,RM,ZONA2,MUT,31.8,219,Mensual
+Dimensión humana,Ene,RM,ZONA2,Mall Paseo,23.0,219,Mensual
+Dimensión humana,Ene,Regiones,ZONA2,Cenco Malls,58.1,159,Mensual
+Dimensión humana,Ene,Regiones,ZONA2,Mallplaza,46.6,159,Mensual
+Dimensión humana,Ene,Regiones,ZONA2,Mall Arauco,41.2,159,Mensual
+Dimensión humana,Ene,Regiones,ZONA2,Mall Vivo,40.1,159,Mensual
+Dimensión humana,Ene,Regiones,ZONA2,Mall Open,38.4,159,Mensual
+Dimensión humana,Ene,Regiones,ZONA2,MUT,0.0,159,Mensual
+Dimensión humana,Ene,Regiones,ZONA2,Mall Paseo,31.2,159,Mensual
+Dimensión humana,Ene,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,63.0,61,Mensual
+Dimensión humana,Ene,Gran Valparaíso,ZONA_REGIONES,Mallplaza,48.1,61,Mensual
+Dimensión humana,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,67.2,61,Mensual
+Dimensión humana,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,35.2,61,Mensual
+Dimensión humana,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Open,29.8,61,Mensual
+Dimensión humana,Ene,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,61,Mensual
+Dimensión humana,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,44.1,61,Mensual
+Dimensión humana,Ene,Antofagasta,ZONA_REGIONES,Cenco Malls,34.1,21,Mensual
+Dimensión humana,Ene,Antofagasta,ZONA_REGIONES,Mallplaza,81.4,21,Mensual
+Dimensión humana,Ene,Antofagasta,ZONA_REGIONES,Mall Arauco,27.8,21,Mensual
+Dimensión humana,Ene,Antofagasta,ZONA_REGIONES,Mall Vivo,19.1,21,Mensual
+Dimensión humana,Ene,Antofagasta,ZONA_REGIONES,Mall Open,20.9,21,Mensual
+Dimensión humana,Ene,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Mensual
+Dimensión humana,Ene,Antofagasta,ZONA_REGIONES,Mall Paseo,31.2,21,Mensual
+Dimensión humana,Ene,Rancagua,ZONA_REGIONES,Cenco Malls,54.9,23,Mensual
+Dimensión humana,Ene,Rancagua,ZONA_REGIONES,Mallplaza,41.1,23,Mensual
+Dimensión humana,Ene,Rancagua,ZONA_REGIONES,Mall Arauco,23.7,23,Mensual
+Dimensión humana,Ene,Rancagua,ZONA_REGIONES,Mall Vivo,44.5,23,Mensual
+Dimensión humana,Ene,Rancagua,ZONA_REGIONES,Mall Open,77.3,23,Mensual
+Dimensión humana,Ene,Rancagua,ZONA_REGIONES,MUT,0.0,23,Mensual
+Dimensión humana,Ene,Rancagua,ZONA_REGIONES,Mall Paseo,23.4,23,Mensual
+Dimensión humana,Ene,Temuco,ZONA_REGIONES,Cenco Malls,71.5,40,Mensual
+Dimensión humana,Ene,Temuco,ZONA_REGIONES,Mallplaza,28.9,40,Mensual
+Dimensión humana,Ene,Temuco,ZONA_REGIONES,Mall Arauco,37.8,40,Mensual
+Dimensión humana,Ene,Temuco,ZONA_REGIONES,Mall Vivo,58.1,40,Mensual
+Dimensión humana,Ene,Temuco,ZONA_REGIONES,Mall Open,11.6,40,Mensual
+Dimensión humana,Ene,Temuco,ZONA_REGIONES,MUT,0.0,40,Mensual
+Dimensión humana,Ene,Temuco,ZONA_REGIONES,Mall Paseo,22.1,40,Mensual
+Dimensión humana,Ene,Osorno,ZONA_REGIONES,Cenco Malls,53.5,14,Mensual
+Dimensión humana,Ene,Osorno,ZONA_REGIONES,Mallplaza,54.3,14,Mensual
+Dimensión humana,Ene,Osorno,ZONA_REGIONES,Mall Arauco,39.8,14,Mensual
+Dimensión humana,Ene,Osorno,ZONA_REGIONES,Mall Vivo,21.2,14,Mensual
+Dimensión humana,Ene,Osorno,ZONA_REGIONES,Mall Open,25.1,14,Mensual
+Dimensión humana,Ene,Osorno,ZONA_REGIONES,MUT,0.0,14,Mensual
+Dimensión humana,Ene,Osorno,ZONA_REGIONES,Mall Paseo,40.1,14,Mensual
+Dimensión humana,Ene,Total,Total,Cenco Malls,50.1,378,Mensual
+Dimensión humana,Ene,Total,Total,Mallplaza,52.0,378,Mensual
+Dimensión humana,Ene,Total,Total,Mall Arauco,38.9,378,Mensual
+Dimensión humana,Ene,Total,Total,Mall Vivo,33.9,378,Mensual
+Dimensión humana,Ene,Total,Total,Mall Open,27.5,378,Mensual
+Dimensión humana,Ene,Total,Total,MUT,20.0,378,Mensual
+Dimensión humana,Ene,Total,Total,Mall Paseo,26.0,378,Mensual
+Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,68.9,87,Mensual
+Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mallplaza,44.8,87,Mensual
+Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,50.2,87,Mensual
+Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,32.1,87,Mensual
+Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mall Open,26.6,87,Mensual
+Dimensión humana,Feb,RM ORIENTE,ZONA_RM,MUT,52.2,87,Mensual
+Dimensión humana,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,34.2,87,Mensual
+Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,36.7,116,Mensual
+Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,76.6,116,Mensual
+Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,38.4,116,Mensual
+Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,37.5,116,Mensual
+Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,11.2,116,Mensual
+Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,MUT,30.4,116,Mensual
+Dimensión humana,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,24.3,116,Mensual
+Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,38.9,87,Mensual
+Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,47.7,87,Mensual
+Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,43.4,87,Mensual
+Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,33.5,87,Mensual
+Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.3,87,Mensual
+Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,31.3,87,Mensual
+Dimensión humana,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,12.5,87,Mensual
+Dimensión humana,Feb,RM,ZONA2,Cenco Malls,47.3,290,Mensual
+Dimensión humana,Feb,RM,ZONA2,Mallplaza,56.3,290,Mensual
+Dimensión humana,Feb,RM,ZONA2,Mall Arauco,43.8,290,Mensual
+Dimensión humana,Feb,RM,ZONA2,Mall Vivo,34.4,290,Mensual
+Dimensión humana,Feb,RM,ZONA2,Mall Open,14.8,290,Mensual
+Dimensión humana,Feb,RM,ZONA2,MUT,37.3,290,Mensual
+Dimensión humana,Feb,RM,ZONA2,Mall Paseo,22.9,290,Mensual
+Dimensión humana,Feb,Regiones,ZONA2,Cenco Malls,57.3,86,Mensual
+Dimensión humana,Feb,Regiones,ZONA2,Mallplaza,46.7,86,Mensual
+Dimensión humana,Feb,Regiones,ZONA2,Mall Arauco,43.2,86,Mensual
+Dimensión humana,Feb,Regiones,ZONA2,Mall Vivo,29.0,86,Mensual
+Dimensión humana,Feb,Regiones,ZONA2,Mall Open,25.6,86,Mensual
+Dimensión humana,Feb,Regiones,ZONA2,MUT,0.0,86,Mensual
+Dimensión humana,Feb,Regiones,ZONA2,Mall Paseo,48.5,86,Mensual
+Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,55.9,18,Mensual
+Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,55.7,18,Mensual
+Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,60.6,18,Mensual
+Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,23.7,18,Mensual
+Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,19.4,18,Mensual
+Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,18,Mensual
+Dimensión humana,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,64.0,18,Mensual
+Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,3.1,8,Mensual
+Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,62.0,8,Mensual
+Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,43.2,8,Mensual
+Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,3.1,8,Mensual
+Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mall Open,3.1,8,Mensual
+Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,MUT,0.0,8,Mensual
+Dimensión humana,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,46.4,8,Mensual
+Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,74.8,27,Mensual
+Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mallplaza,44.2,27,Mensual
+Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,36.5,27,Mensual
+Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,30.8,27,Mensual
+Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mall Open,48.8,27,Mensual
+Dimensión humana,Feb,Rancagua,ZONA_REGIONES,MUT,0.0,27,Mensual
+Dimensión humana,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,46.6,27,Mensual
+Dimensión humana,Feb,Temuco,ZONA_REGIONES,Cenco Malls,59.4,31,Mensual
+Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mallplaza,39.0,31,Mensual
+Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mall Arauco,38.1,31,Mensual
+Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mall Vivo,47.3,31,Mensual
+Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mall Open,13.5,31,Mensual
+Dimensión humana,Feb,Temuco,ZONA_REGIONES,MUT,0.0,31,Mensual
+Dimensión humana,Feb,Temuco,ZONA_REGIONES,Mall Paseo,19.6,31,Mensual
+Dimensión humana,Feb,Osorno,ZONA_REGIONES,Cenco Malls,100.0,2,Mensual
+Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mallplaza,0.0,2,Mensual
+Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mall Arauco,0.0,2,Mensual
+Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mall Vivo,39.9,2,Mensual
+Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mall Open,39.9,2,Mensual
+Dimensión humana,Feb,Osorno,ZONA_REGIONES,MUT,0.0,2,Mensual
+Dimensión humana,Feb,Osorno,ZONA_REGIONES,Mall Paseo,100.0,2,Mensual
+Dimensión humana,Feb,Total,Total,Cenco Malls,51.0,376,Mensual
+Dimensión humana,Feb,Total,Total,Mallplaza,52.8,376,Mensual
+Dimensión humana,Feb,Total,Total,Mall Arauco,43.6,376,Mensual
+Dimensión humana,Feb,Total,Total,Mall Vivo,32.4,376,Mensual
+Dimensión humana,Feb,Total,Total,Mall Open,18.8,376,Mensual
+Dimensión humana,Feb,Total,Total,MUT,23.5,376,Mensual
+Dimensión humana,Feb,Total,Total,Mall Paseo,32.4,376,Mensual
 Dimensión bienestar,Mar,RM ORIENTE,ZONA_RM,Cenco Malls,40.3,75,Mensual
 Dimensión bienestar,Mar,RM ORIENTE,ZONA_RM,Mallplaza,50.4,75,Mensual
 Dimensión bienestar,Mar,RM ORIENTE,ZONA_RM,Mall Arauco,41.8,75,Mensual
@@ -3387,3 +3541,157 @@ Dimensión bienestar,Dic,Total,Total,Mall Vivo,34.8,374,Mensual
 Dimensión bienestar,Dic,Total,Total,Mall Open,25.4,374,Mensual
 Dimensión bienestar,Dic,Total,Total,MUT,24.3,374,Mensual
 Dimensión bienestar,Dic,Total,Total,Mall Paseo,31.0,374,Mensual
+Dimensión bienestar,Ene,RM ORIENTE,ZONA_RM,Cenco Malls,46.4,62,Mensual
+Dimensión bienestar,Ene,RM ORIENTE,ZONA_RM,Mallplaza,46.3,62,Mensual
+Dimensión bienestar,Ene,RM ORIENTE,ZONA_RM,Mall Arauco,28.2,62,Mensual
+Dimensión bienestar,Ene,RM ORIENTE,ZONA_RM,Mall Vivo,15.7,62,Mensual
+Dimensión bienestar,Ene,RM ORIENTE,ZONA_RM,Mall Open,18.3,62,Mensual
+Dimensión bienestar,Ene,RM ORIENTE,ZONA_RM,MUT,49.1,62,Mensual
+Dimensión bienestar,Ene,RM ORIENTE,ZONA_RM,Mall Paseo,12.3,62,Mensual
+Dimensión bienestar,Ene,RM SUR ORIENTE,ZONA_RM,Cenco Malls,55.5,54,Mensual
+Dimensión bienestar,Ene,RM SUR ORIENTE,ZONA_RM,Mallplaza,67.1,54,Mensual
+Dimensión bienestar,Ene,RM SUR ORIENTE,ZONA_RM,Mall Arauco,42.3,54,Mensual
+Dimensión bienestar,Ene,RM SUR ORIENTE,ZONA_RM,Mall Vivo,43.1,54,Mensual
+Dimensión bienestar,Ene,RM SUR ORIENTE,ZONA_RM,Mall Open,31.0,54,Mensual
+Dimensión bienestar,Ene,RM SUR ORIENTE,ZONA_RM,MUT,38.8,54,Mensual
+Dimensión bienestar,Ene,RM SUR ORIENTE,ZONA_RM,Mall Paseo,33.5,54,Mensual
+Dimensión bienestar,Ene,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,42.7,103,Mensual
+Dimensión bienestar,Ene,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,44.7,103,Mensual
+Dimensión bienestar,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,53.2,103,Mensual
+Dimensión bienestar,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,29.0,103,Mensual
+Dimensión bienestar,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Open,16.4,103,Mensual
+Dimensión bienestar,Ene,RM CENTRO PONIENTE,ZONA_RM,MUT,24.5,103,Mensual
+Dimensión bienestar,Ene,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,21.4,103,Mensual
+Dimensión bienestar,Ene,RM,ZONA2,Cenco Malls,48.0,219,Mensual
+Dimensión bienestar,Ene,RM,ZONA2,Mallplaza,52.6,219,Mensual
+Dimensión bienestar,Ene,RM,ZONA2,Mall Arauco,42.0,219,Mensual
+Dimensión bienestar,Ene,RM,ZONA2,Mall Vivo,29.6,219,Mensual
+Dimensión bienestar,Ene,RM,ZONA2,Mall Open,21.7,219,Mensual
+Dimensión bienestar,Ene,RM,ZONA2,MUT,36.6,219,Mensual
+Dimensión bienestar,Ene,RM,ZONA2,Mall Paseo,22.6,219,Mensual
+Dimensión bienestar,Ene,Regiones,ZONA2,Cenco Malls,55.3,159,Mensual
+Dimensión bienestar,Ene,Regiones,ZONA2,Mallplaza,45.7,159,Mensual
+Dimensión bienestar,Ene,Regiones,ZONA2,Mall Arauco,42.9,159,Mensual
+Dimensión bienestar,Ene,Regiones,ZONA2,Mall Vivo,40.6,159,Mensual
+Dimensión bienestar,Ene,Regiones,ZONA2,Mall Open,40.5,159,Mensual
+Dimensión bienestar,Ene,Regiones,ZONA2,MUT,0.0,159,Mensual
+Dimensión bienestar,Ene,Regiones,ZONA2,Mall Paseo,31.0,159,Mensual
+Dimensión bienestar,Ene,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,51.7,61,Mensual
+Dimensión bienestar,Ene,Gran Valparaíso,ZONA_REGIONES,Mallplaza,44.6,61,Mensual
+Dimensión bienestar,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,70.4,61,Mensual
+Dimensión bienestar,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,31.4,61,Mensual
+Dimensión bienestar,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Open,40.7,61,Mensual
+Dimensión bienestar,Ene,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,61,Mensual
+Dimensión bienestar,Ene,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,47.9,61,Mensual
+Dimensión bienestar,Ene,Antofagasta,ZONA_REGIONES,Cenco Malls,43.5,21,Mensual
+Dimensión bienestar,Ene,Antofagasta,ZONA_REGIONES,Mallplaza,83.8,21,Mensual
+Dimensión bienestar,Ene,Antofagasta,ZONA_REGIONES,Mall Arauco,30.2,21,Mensual
+Dimensión bienestar,Ene,Antofagasta,ZONA_REGIONES,Mall Vivo,25.6,21,Mensual
+Dimensión bienestar,Ene,Antofagasta,ZONA_REGIONES,Mall Open,20.9,21,Mensual
+Dimensión bienestar,Ene,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Mensual
+Dimensión bienestar,Ene,Antofagasta,ZONA_REGIONES,Mall Paseo,33.7,21,Mensual
+Dimensión bienestar,Ene,Rancagua,ZONA_REGIONES,Cenco Malls,52.3,23,Mensual
+Dimensión bienestar,Ene,Rancagua,ZONA_REGIONES,Mallplaza,38.8,23,Mensual
+Dimensión bienestar,Ene,Rancagua,ZONA_REGIONES,Mall Arauco,20.5,23,Mensual
+Dimensión bienestar,Ene,Rancagua,ZONA_REGIONES,Mall Vivo,53.4,23,Mensual
+Dimensión bienestar,Ene,Rancagua,ZONA_REGIONES,Mall Open,70.9,23,Mensual
+Dimensión bienestar,Ene,Rancagua,ZONA_REGIONES,MUT,0.0,23,Mensual
+Dimensión bienestar,Ene,Rancagua,ZONA_REGIONES,Mall Paseo,22.2,23,Mensual
+Dimensión bienestar,Ene,Temuco,ZONA_REGIONES,Cenco Malls,70.0,40,Mensual
+Dimensión bienestar,Ene,Temuco,ZONA_REGIONES,Mallplaza,32.6,40,Mensual
+Dimensión bienestar,Ene,Temuco,ZONA_REGIONES,Mall Arauco,43.9,40,Mensual
+Dimensión bienestar,Ene,Temuco,ZONA_REGIONES,Mall Vivo,48.9,40,Mensual
+Dimensión bienestar,Ene,Temuco,ZONA_REGIONES,Mall Open,12.9,40,Mensual
+Dimensión bienestar,Ene,Temuco,ZONA_REGIONES,MUT,0.0,40,Mensual
+Dimensión bienestar,Ene,Temuco,ZONA_REGIONES,Mall Paseo,19.4,40,Mensual
+Dimensión bienestar,Ene,Osorno,ZONA_REGIONES,Cenco Malls,62.3,14,Mensual
+Dimensión bienestar,Ene,Osorno,ZONA_REGIONES,Mallplaza,47.2,14,Mensual
+Dimensión bienestar,Ene,Osorno,ZONA_REGIONES,Mall Arauco,39.8,14,Mensual
+Dimensión bienestar,Ene,Osorno,ZONA_REGIONES,Mall Vivo,23.9,14,Mensual
+Dimensión bienestar,Ene,Osorno,ZONA_REGIONES,Mall Open,34.0,14,Mensual
+Dimensión bienestar,Ene,Osorno,ZONA_REGIONES,MUT,0.0,14,Mensual
+Dimensión bienestar,Ene,Osorno,ZONA_REGIONES,Mall Paseo,25.1,14,Mensual
+Dimensión bienestar,Ene,Total,Total,Cenco Malls,50.8,378,Mensual
+Dimensión bienestar,Ene,Total,Total,Mallplaza,50.0,378,Mensual
+Dimensión bienestar,Ene,Total,Total,Mall Arauco,42.3,378,Mensual
+Dimensión bienestar,Ene,Total,Total,Mall Vivo,33.7,378,Mensual
+Dimensión bienestar,Ene,Total,Total,Mall Open,28.7,378,Mensual
+Dimensión bienestar,Ene,Total,Total,MUT,23.0,378,Mensual
+Dimensión bienestar,Ene,Total,Total,Mall Paseo,25.7,378,Mensual
+Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,54.9,87,Mensual
+Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mallplaza,54.0,87,Mensual
+Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,40.8,87,Mensual
+Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,44.5,87,Mensual
+Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mall Open,29.7,87,Mensual
+Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,MUT,61.6,87,Mensual
+Dimensión bienestar,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,31.6,87,Mensual
+Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,43.8,116,Mensual
+Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,68.6,116,Mensual
+Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,39.4,116,Mensual
+Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,31.8,116,Mensual
+Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,18.2,116,Mensual
+Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,MUT,37.7,116,Mensual
+Dimensión bienestar,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,34.2,116,Mensual
+Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,33.4,87,Mensual
+Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,50.2,87,Mensual
+Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,37.7,87,Mensual
+Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,26.5,87,Mensual
+Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,11.2,87,Mensual
+Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,33.3,87,Mensual
+Dimensión bienestar,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,23.8,87,Mensual
+Dimensión bienestar,Feb,RM,ZONA2,Cenco Malls,43.4,290,Mensual
+Dimensión bienestar,Feb,RM,ZONA2,Mallplaza,57.4,290,Mensual
+Dimensión bienestar,Feb,RM,ZONA2,Mall Arauco,39.2,290,Mensual
+Dimensión bienestar,Feb,RM,ZONA2,Mall Vivo,33.7,290,Mensual
+Dimensión bienestar,Feb,RM,ZONA2,Mall Open,19.1,290,Mensual
+Dimensión bienestar,Feb,RM,ZONA2,MUT,43.3,290,Mensual
+Dimensión bienestar,Feb,RM,ZONA2,Mall Paseo,29.6,290,Mensual
+Dimensión bienestar,Feb,Regiones,ZONA2,Cenco Malls,56.0,86,Mensual
+Dimensión bienestar,Feb,Regiones,ZONA2,Mallplaza,35.3,86,Mensual
+Dimensión bienestar,Feb,Regiones,ZONA2,Mall Arauco,50.6,86,Mensual
+Dimensión bienestar,Feb,Regiones,ZONA2,Mall Vivo,20.9,86,Mensual
+Dimensión bienestar,Feb,Regiones,ZONA2,Mall Open,19.3,86,Mensual
+Dimensión bienestar,Feb,Regiones,ZONA2,MUT,0.0,86,Mensual
+Dimensión bienestar,Feb,Regiones,ZONA2,Mall Paseo,40.6,86,Mensual
+Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,55.9,18,Mensual
+Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,30.5,18,Mensual
+Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,60.6,18,Mensual
+Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,2.4,18,Mensual
+Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,0.0,18,Mensual
+Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,18,Mensual
+Dimensión bienestar,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,56.1,18,Mensual
+Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,0.0,8,Mensual
+Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,62.0,8,Mensual
+Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,40.1,8,Mensual
+Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,8,Mensual
+Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mall Open,0.0,8,Mensual
+Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,MUT,0.0,8,Mensual
+Dimensión bienestar,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,57.2,8,Mensual
+Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,75.6,27,Mensual
+Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mallplaza,31.1,27,Mensual
+Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,57.1,27,Mensual
+Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,24.6,27,Mensual
+Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mall Open,48.9,27,Mensual
+Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,MUT,0.0,27,Mensual
+Dimensión bienestar,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,28.8,27,Mensual
+Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Cenco Malls,54.3,31,Mensual
+Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mallplaza,39.0,31,Mensual
+Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mall Arauco,37.2,31,Mensual
+Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mall Vivo,49.4,31,Mensual
+Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mall Open,21.9,31,Mensual
+Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,MUT,0.0,31,Mensual
+Dimensión bienestar,Feb,Temuco,ZONA_REGIONES,Mall Paseo,11.7,31,Mensual
+Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Cenco Malls,100.0,2,Mensual
+Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mallplaza,0.0,2,Mensual
+Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mall Arauco,39.9,2,Mensual
+Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mall Vivo,39.9,2,Mensual
+Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mall Open,0.0,2,Mensual
+Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,MUT,0.0,2,Mensual
+Dimensión bienestar,Feb,Osorno,ZONA_REGIONES,Mall Paseo,100.0,2,Mensual
+Dimensión bienestar,Feb,Total,Total,Cenco Malls,48.0,376,Mensual
+Dimensión bienestar,Feb,Total,Total,Mallplaza,49.2,376,Mensual
+Dimensión bienestar,Feb,Total,Total,Mall Arauco,43.4,376,Mensual
+Dimensión bienestar,Feb,Total,Total,Mall Vivo,28.9,376,Mensual
+Dimensión bienestar,Feb,Total,Total,Mall Open,19.2,376,Mensual
+Dimensión bienestar,Feb,Total,Total,MUT,27.2,376,Mensual
+Dimensión bienestar,Feb,Total,Total,Mall Paseo,33.7,376,Mensual

@@ -433,7 +433,9 @@ else:
 
     # Cargar datos solo si es necesario
     try:
-        data = cargar_datos()
+        if "data" not in st.session_state:
+            st.session_state["data"] = cargar_datos()
+            data = st.session_state["data"] 
         if data is None:
             st.warning("No se pudieron cargar los datos. Por favor, verifica que los archivos CSV estén en la carpeta 'data/output/'.")
     except Exception as e:
